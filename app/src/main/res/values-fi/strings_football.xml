@@ -33,8 +33,8 @@
     <string name="fb_form_w">V</string>
     <string name="fb_form_d">T</string>
     <string name="fb_form_l">H</string>
-    <string name="fb_rush_ad">📺 Katso mainos: −%1$d päivää (jäljellä %2$d päivää)</string>
-    <string name="fb_rushed">Rakentamista nopeutettiin %1$s päivällä</string>
+    <string name="fb_rush_ad">📺 Katso mainos: valmis heti (jäljellä %1$d päivää)</string>
+    <string name="fb_rushed">Rakennus valmis!</string>
     <string name="game_football_manager_name">Seurapomo</string>
     <string name="game_football_manager_desc">Johda jalkapalloseuraa omalla tavallasi: kaikki Euroopan sarjat, realistinen otteluohjelma, eurocupit ja MM-kisat, yksityiskohtainen taktiikka, harjoittelu, junioriakatemia, talous ja elävät siirtomarkkinat.</string>
     <string name="fb_tagline">Rakenna dynastia. Jokainen päätös on sinun.</string>

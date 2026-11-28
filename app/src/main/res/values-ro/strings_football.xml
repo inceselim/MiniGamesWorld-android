@@ -33,8 +33,8 @@
     <string name="fb_form_w">V</string>
     <string name="fb_form_d">E</string>
     <string name="fb_form_l">Î</string>
-    <string name="fb_rush_ad">📺 Urmărește reclama: −%1$d zile (încă %2$d zile)</string>
-    <string name="fb_rushed">Construcția a fost accelerată cu %1$s zile</string>
+    <string name="fb_rush_ad">📺 Urmărește reclama: finalizează acum (încă %1$d zile)</string>
+    <string name="fb_rushed">Construcția este gata!</string>
     <string name="game_football_manager_name">Șeful clubului</string>
     <string name="game_football_manager_desc">Conduce un club de fotbal în stilul tău: toate ligile din Europa, calendar realist, cupe europene și Cupe Mondiale, tactici detaliate, antrenamente, academie de juniori, finanțe și o piață de transferuri vie.</string>
     <string name="fb_tagline">Construiește o dinastie. Fiecare decizie e a ta.</string>

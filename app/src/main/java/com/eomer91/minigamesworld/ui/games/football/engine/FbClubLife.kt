@@ -545,17 +545,14 @@ object FbClubLife {
     fun upgradeDaysLeft(world: FbWorld, c: FbClub): Int =
         if (c.upgradeType < 0) 0 else max(0, (c.upgradeSeason - world.season) * 365 + c.upgradeDay - world.day)
 
-    const val RUSH_DAYS = 30
-
-    /** Odullu reklam: insaati RUSH_DAYS gun kisalt (en az 1 gun kalir). Kisaltilan gun sayisi; 0 ise olmadi. */
+    /** Odullu reklam: insaati hemen tamamla. Atlanan gun sayisi; 0 ise insaat yoktu. */
     fun rushUpgrade(world: FbWorld, c: FbClub): Int {
+        if (c.upgradeType < 0) return 0
         val left = upgradeDaysLeft(world, c)
-        if (left <= 1) return 0
-        val newLeft = max(1, left - RUSH_DAYS)
-        val end = world.day + newLeft
-        c.upgradeSeason = world.season + end / 365
-        c.upgradeDay = end % 365
-        return left - newLeft
+        c.upgradeSeason = world.season
+        c.upgradeDay = world.day
+        upgradeCheck(world, c)
+        return max(1, left)
     }
 
     private fun upgradeCheck(world: FbWorld, c: FbClub) {
@@ -593,18 +590,15 @@ object FbClubLife {
     // ================================================================== reklam bonusu
 
     const val AD_BONUS_PER_WEEK = 3
+    const val AD_BONUS_AMOUNT = 200_000_000L
 
     /**
      * Reklam izleyince kulube eklenecek tutar. Buyuk kulupte yillik gelirin %1.5'i; gelir kuculdukce
      * oran %5'e kadar cikar, alt liglerde ek carpan (2. lig x1.25, 3. lig ve alti x1.5). En az 100 bin.
      */
-    fun adBonusAmount(world: FbWorld, c: FbClub): Long {
-        val rev = FbBanking.yearRevenue(world, c).coerceAtLeast(1L)
-        var pct = (0.015 * kotlin.math.sqrt(30_000_000.0 / rev)).coerceIn(0.015, 0.05)
-        val tier = world.leagues.getOrNull(c.league)?.tier ?: 1
-        pct *= when { tier >= 3 -> 1.5; tier == 2 -> 1.25; else -> 1.0 }
-        return FbEconomy.roundValue(max(100_000L, (rev * pct).toLong()))
-    }
+    /** Odullu reklam (yatirimci bonusu): sabit tutar. */
+    @Suppress("UNUSED_PARAMETER")
+    fun adBonusAmount(world: FbWorld, c: FbClub): Long = AD_BONUS_AMOUNT
 
     fun adBonusLeft(world: FbWorld): Int {
         val wk = world.season * 100 + world.day / 7

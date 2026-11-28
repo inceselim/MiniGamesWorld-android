@@ -43,8 +43,8 @@ android {
         minSdk = 24
         targetSdk = 36
         // Play Store'daki son surum 3 idi. Her yuklemede artir.
-        versionCode = 20
-        versionName = "3.0.0"
+        versionCode = 21
+        versionName = "3.0.1"
 
         // Reklamlar Unity Ads ile gosterilir. AdMob uygulama kimligi yalnizca Google UMP
         // (GDPR onay formu) icin manifestte kalir; AdMob SDK'si artik yok.

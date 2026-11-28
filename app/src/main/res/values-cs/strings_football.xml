@@ -33,8 +33,8 @@
     <string name="fb_form_w">V</string>
     <string name="fb_form_d">R</string>
     <string name="fb_form_l">P</string>
-    <string name="fb_rush_ad">📺 Sledovat reklamu: −%1$d dní (zbývá %2$d dní)</string>
-    <string name="fb_rushed">Stavba urychlena o %1$s dní</string>
+    <string name="fb_rush_ad">📺 Sledovat reklamu: dokončit hned (zbývá %1$d dní)</string>
+    <string name="fb_rushed">Stavba dokončena!</string>
     <string name="game_football_manager_name">Šéf klubu</string>
     <string name="game_football_manager_desc">Řiď fotbalový klub po svém: všechny evropské ligy, realistický rozpis, evropské poháry a mistrovství světa, detailní taktika, trénink, mládežnická akademie, finance a živý přestupový trh.</string>
     <string name="fb_tagline">Vybuduj dynastii. Každé rozhodnutí je tvoje.</string>

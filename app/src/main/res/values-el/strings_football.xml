@@ -33,8 +33,8 @@
     <string name="fb_form_w">Ν</string>
     <string name="fb_form_d">Ι</string>
     <string name="fb_form_l">Η</string>
-    <string name="fb_rush_ad">📺 Δες διαφήμιση: −%1$d ημέρες (απομένουν %2$d ημέρες)</string>
-    <string name="fb_rushed">Η κατασκευή επιταχύνθηκε κατά %1$s ημέρες</string>
+    <string name="fb_rush_ad">📺 Δες διαφήμιση: ολοκλήρωση τώρα (απομένουν %1$d ημέρες)</string>
+    <string name="fb_rushed">Η κατασκευή ολοκληρώθηκε!</string>
     <string name="game_football_manager_name">Αφεντικό συλλόγου</string>
     <string name="game_football_manager_desc">Διοίκησε έναν ποδοσφαιρικό σύλλογο με τον δικό σου τρόπο: κάθε πρωτάθλημα της Ευρώπης, ρεαλιστικό πρόγραμμα, ευρωπαϊκά κύπελλα και Μουντιάλ, λεπτομερής τακτική, προπόνηση, ακαδημία νέων, οικονομικά και ζωντανή αγορά μεταγραφών.</string>
     <string name="fb_tagline">Χτίσε μια δυναστεία. Κάθε απόφαση είναι δική σου.</string>

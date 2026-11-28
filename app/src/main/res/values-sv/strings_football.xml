@@ -33,8 +33,8 @@
     <string name="fb_form_w">V</string>
     <string name="fb_form_d">O</string>
     <string name="fb_form_l">F</string>
-    <string name="fb_rush_ad">📺 Titta på annons: −%1$d dagar (%2$d dagar kvar)</string>
-    <string name="fb_rushed">Bygget påskyndat med %1$s dagar</string>
+    <string name="fb_rush_ad">📺 Titta på annons: klart direkt (%1$d dagar kvar)</string>
+    <string name="fb_rushed">Bygget är klart!</string>
     <string name="game_football_manager_name">Klubbchefen</string>
     <string name="game_football_manager_desc">Led en fotbollsklubb på ditt sätt: alla ligor i Europa, realistiskt spelschema, europacuper och VM, detaljerad taktik, träning, ungdomsakademi, ekonomi och en levande transfermarknad.</string>
     <string name="fb_tagline">Bygg en dynasti. Varje beslut är ditt.</string>

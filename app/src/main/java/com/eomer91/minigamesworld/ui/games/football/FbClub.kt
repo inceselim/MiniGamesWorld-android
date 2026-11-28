@@ -286,10 +286,10 @@ private fun Facilities(world: FbWorld, vm: FootballViewModel) {
                 Text(stringResource(R.string.fb_under_construction, stringResource(facilityName(f)), FbFormat.shortDate(world, c.upgradeDay) +
                     (if (c.upgradeSeason > world.season) " ${FbFormat.season(c.upgradeSeason)}" else "")), color = FbColors.Yellow, fontSize = 14.sp, fontWeight = FontWeight.Bold)
                 val left = FbClubLife.upgradeDaysLeft(world, c)
-                if (left > 1) {
+                if (left >= 1) {
                     val showRewarded = rememberRewardedLauncher()
                     Spacer(Modifier.height(8.dp))
-                    FbButton(stringResource(R.string.fb_rush_ad, minOf(FbClubLife.RUSH_DAYS, left - 1), left),
+                    FbButton(stringResource(R.string.fb_rush_ad, left),
                         { showRewarded({ vm.rushFacility() }, { vm.toast(R.string.ad_not_ready) }) },
                         color = FbColors.Yellow, textColor = Color.Black)
                 }

@@ -33,8 +33,8 @@
     <string name="fb_form_w">W</string>
     <string name="fb_form_d">G</string>
     <string name="fb_form_l">V</string>
-    <string name="fb_rush_ad">📺 Advertentie bekijken: −%1$d dagen (nog %2$d dagen)</string>
-    <string name="fb_rushed">Bouw %1$s dagen versneld</string>
+    <string name="fb_rush_ad">📺 Advertentie bekijken: nu afronden (nog %1$d dagen)</string>
+    <string name="fb_rushed">Bouw voltooid!</string>
     <string name="game_football_manager_name">Clubbaas</string>
     <string name="game_football_manager_desc">Leid een voetbalclub op jouw manier: elke competitie in Europa, een realistische kalender, Europese bekers en WK\'s, gedetailleerde tactiek, training, jeugdacademie, financiën en een levendige transfermarkt.</string>
     <string name="fb_tagline">Bouw een dynastie. Elke beslissing is aan jou.</string>

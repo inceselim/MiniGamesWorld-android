@@ -361,7 +361,7 @@ class FootballViewModel @Inject constructor(
             val d = withContext(engine) { FbClubLife.rushUpgrade(w, w.clubs[w.userClub]) }
             bump()
             if (d > 0) {
-                toast(R.string.fb_rushed, d.toString())
+                toast(R.string.fb_rushed)
                 withContext(engine) { runCatching { repo.save(w) } }
             }
         }

@@ -33,8 +33,8 @@
     <string name="fb_form_w">Z</string>
     <string name="fb_form_d">N</string>
     <string name="fb_form_l">P</string>
-    <string name="fb_rush_ad">📺 Oglej si oglas: −%1$d dni (še %2$d dni)</string>
-    <string name="fb_rushed">Gradnja pospešena za %1$s dni</string>
+    <string name="fb_rush_ad">📺 Oglej si oglas: dokončaj zdaj (še %1$d dni)</string>
+    <string name="fb_rushed">Gradnja končana!</string>
     <string name="game_football_manager_name">Šef kluba</string>
     <string name="game_football_manager_desc">Vodi nogometni klub po svoje: vse lige v Evropi, realističen koledar, evropski pokali in svetovna prvenstva, podrobna taktika, treningi, mladinska šola, finance in živahen prestopni trg.</string>
     <string name="fb_tagline">Zgradi dinastijo. Vsaka odločitev je tvoja.</string>

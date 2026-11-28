@@ -107,14 +107,14 @@ class FbClubLifeTest {
         assertEquals("BUSY", FbClubLife.startUpgrade(w, c, Facility.YOUTH))
         assertEquals(cost, c.ledger[Fin.UPGRADES.ordinal])
         val days = FbClubLife.upgradeDays(c, Facility.TRAINING)
-        // Reklamla hizlandirma: kalan sure 30 gun kisalir
+        // Reklamla hizlandirma: insaat hemen tamamlanir
         val left0 = FbClubLife.upgradeDaysLeft(w, c)
         assertEquals(days, left0)
-        assertEquals(FbClubLife.RUSH_DAYS, FbClubLife.rushUpgrade(w, c))
-        assertEquals(days - FbClubLife.RUSH_DAYS, FbClubLife.upgradeDaysLeft(w, c))
-        repeat(days - FbClubLife.RUSH_DAYS + 8) { FbSeason.advanceDay(w, autoUser = true) }
+        assertEquals(days, FbClubLife.rushUpgrade(w, c))
         assertEquals(lvl + 1, c.trainingFacilities)
         assertEquals(-1, c.upgradeType)
+        assertEquals(0, FbClubLife.rushUpgrade(w, c))
+        assertEquals(200_000_000L, FbClubLife.adBonusAmount(w, c))
         // Personel
         val s = FbClubLife.freeStaff(w).first { it.reputation <= c.reputation }
         assertEquals(null, FbClubLife.hireStaff(w, c, s))

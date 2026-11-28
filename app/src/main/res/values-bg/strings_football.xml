@@ -33,8 +33,8 @@
     <string name="fb_form_w">П</string>
     <string name="fb_form_d">Р</string>
     <string name="fb_form_l">З</string>
-    <string name="fb_rush_ad">📺 Гледай реклама: −%1$d дни (остават %2$d дни)</string>
-    <string name="fb_rushed">Строежът е ускорен с %1$s дни</string>
+    <string name="fb_rush_ad">📺 Гледай реклама: завърши сега (остават %1$d дни)</string>
+    <string name="fb_rushed">Строежът е завършен!</string>
     <string name="game_football_manager_name">Шеф на клуба</string>
     <string name="game_football_manager_desc">Управлявай футболен клуб по свой начин: всички първенства в Европа, реалистичен календар, европейски турнири и световни първенства, подробна тактика, тренировки, школа, финанси и жив трансферен пазар.</string>
     <string name="fb_tagline">Изгради династия. Всяко решение е твое.</string>

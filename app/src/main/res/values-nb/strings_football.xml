@@ -33,8 +33,8 @@
     <string name="fb_form_w">S</string>
     <string name="fb_form_d">U</string>
     <string name="fb_form_l">T</string>
-    <string name="fb_rush_ad">📺 Se annonse: −%1$d dager (%2$d dager igjen)</string>
-    <string name="fb_rushed">Byggingen ble fremskyndet med %1$s dager</string>
+    <string name="fb_rush_ad">📺 Se annonse: fullfør nå (%1$d dager igjen)</string>
+    <string name="fb_rushed">Byggingen er ferdig!</string>
     <string name="game_football_manager_name">Klubbsjefen</string>
     <string name="game_football_manager_desc">Led en fotballklubb på din måte: alle ligaer i Europa, realistisk terminliste, europacuper og VM, detaljert taktikk, trening, ungdomsakademi, økonomi og et levende overgangsmarked.</string>
     <string name="fb_tagline">Bygg et dynasti. Hver avgjørelse er din.</string>

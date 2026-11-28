@@ -33,8 +33,8 @@
     <string name="fb_form_w">V</string>
     <string name="fb_form_d">E</string>
     <string name="fb_form_l">D</string>
-    <string name="fb_rush_ad">📺 Assistir anúncio: −%1$d dias (faltam %2$d dias)</string>
-    <string name="fb_rushed">Obra acelerada em %1$s dias</string>
+    <string name="fb_rush_ad">📺 Assistir anúncio: concluir agora (faltam %1$d dias)</string>
+    <string name="fb_rushed">Obra concluída!</string>
     <string name="game_football_manager_name">Chefe do clube</string>
     <string name="game_football_manager_desc">Comande um clube de futebol do seu jeito: todas as ligas da Europa, calendário realista, copas europeias e Copas do Mundo, táticas detalhadas, treinos, categorias de base, finanças e um mercado de transferências vivo.</string>
     <string name="fb_tagline">Construa uma dinastia. Cada decisão é sua.</string>

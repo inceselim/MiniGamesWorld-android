@@ -1,0 +1,48 @@
+<en-US>
+• Club Boss: the investor bonus is now 200M and watching an ad finishes construction instantly
+• Performance improvements and fixes
+</en-US>
+<tr-TR>
+• Kulüp Patronu: yatırımcı bonusu artık 200M, reklam izleyince inşaat anında tamamlanıyor
+• Performans iyileştirmeleri ve düzeltmeler
+</tr-TR>
+<de-DE>
+• Klubboss: Der Investorenbonus beträgt jetzt 200 Mio. und ein Werbevideo stellt Bauprojekte sofort fertig
+• Leistungsverbesserungen und Fehlerbehebungen
+</de-DE>
+<es-ES>
+• Jefe del Club: el bono del inversor ahora es de 200M y ver un anuncio termina las obras al instante
+• Mejoras de rendimiento y correcciones
+</es-ES>
+<fr-FR>
+• Patron du Club : le bonus investisseur passe à 200 M et une pub termine instantanément les travaux
+• Améliorations des performances et corrections
+</fr-FR>
+<it-IT>
+• Boss del Club: il bonus investitore ora è di 200M e guardare una pubblicità completa subito i lavori
+• Miglioramenti delle prestazioni e correzioni
+</it-IT>
+<ja-JP>
+• クラブボス：投資家ボーナスが2億に。広告を見ると建設がすぐに完了
+• パフォーマンスの改善と不具合の修正
+</ja-JP>
+<ru-RU>
+• Босс клуба: бонус инвестора теперь 200 млн, а просмотр рекламы мгновенно завершает строительство
+• Улучшения производительности и исправления
+</ru-RU>
+<da-DK>
+• Klubboss: investorbonussen er nu 200 mio., og en reklame gør byggeriet færdigt med det samme
+• Forbedringer af ydeevne og fejlrettelser
+</da-DK>
+<hu-HU>
+• Klubfőnök: a befektetői bónusz most 200 millió, és egy reklám azonnal befejezi az építkezést
+• Teljesítményjavítások és hibajavítások
+</hu-HU>
+<el-GR>
+• Αφεντικό συλλόγου: το μπόνους επενδυτή είναι πλέον 200 εκ. και μια διαφήμιση ολοκληρώνει αμέσως την κατασκευή
+• Βελτιώσεις απόδοσης και διορθώσεις
+</el-GR>
+<pt-BR>
+• Chefe do Clube: o bônus do investidor agora é de 200 mi e assistir a um anúncio conclui a obra na hora
+• Melhorias de desempenho e correções
+</pt-BR>

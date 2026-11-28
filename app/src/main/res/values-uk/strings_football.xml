@@ -33,8 +33,8 @@
     <string name="fb_form_w">В</string>
     <string name="fb_form_d">Н</string>
     <string name="fb_form_l">П</string>
-    <string name="fb_rush_ad">📺 Переглянь рекламу: −%1$d днів (залишилось %2$d днів)</string>
-    <string name="fb_rushed">Будівництво прискорено на %1$s днів</string>
+    <string name="fb_rush_ad">📺 Переглянь рекламу: завершити зараз (залишилось %1$d днів)</string>
+    <string name="fb_rushed">Будівництво завершено!</string>
     <string name="game_football_manager_name">Бос клубу</string>
     <string name="game_football_manager_desc">Керуй футбольним клубом по-своєму: усі ліги Європи, реалістичний календар, єврокубки та чемпіонати світу, детальна тактика, тренування, академія, фінанси й живий трансферний ринок.</string>
     <string name="fb_tagline">Створи династію. Кожне рішення — твоє.</string>
