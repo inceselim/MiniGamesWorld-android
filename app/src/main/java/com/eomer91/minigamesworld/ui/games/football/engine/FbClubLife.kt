@@ -492,8 +492,8 @@ object FbClubLife {
             val newcomers = ArrayList<FbPlayer>()
             repeat(count) {
                 val golden = rnd.chance(0.02f)
-                val pa = (55f + c.youthRecruitment * 2.5f + c.youthFacilities * 1.5f + cd.level * 0.45f + (yc - 10f) +
-                    rnd.gauss() * 20f + if (golden) 35f else 0f).roundToInt().coerceIn(40, 200)
+                val pa = FbGen.starCap(45f + c.youthRecruitment * 2.5f + c.youthFacilities * 1.5f + cd.level * 0.45f + (yc - 10f) +
+                    rnd.gauss() * 18f + if (golden) 35f else 0f).roundToInt().coerceIn(40, 200)
                 val age = 15 + rnd.int(2)
                 val ca = (pa * (0.33f + rnd.float() * 0.14f) + (age - 15) * 6).roundToInt().coerceIn(25, pa)
                 val nat = if (rnd.chance(0.9f)) c.country else rnd.int(FbCountries.all.size)
@@ -831,7 +831,7 @@ object FbClubLife {
             val target = if (c.confed == Confed.UEFA) 30 else 34
             val missing = target - (abroad[ci] ?: 0)
             repeat(max(0, missing)) {
-                val pa = (40f + c.level * 1.0f + rnd.gauss() * 14f + 12f).roundToInt().coerceIn(45, 195)
+                val pa = FbGen.starCap(40f + c.level * 1.0f + rnd.gauss() * 14f + 12f).roundToInt().coerceIn(45, 195)
                 val age = 17 + rnd.int(3)
                 gen.makePlayer(ci, c, 0f, null, CLUB_ABROAD, fixedAge = age, fixedCa = (pa * 0.62f).roundToInt(), fixedPotential = pa)
             }

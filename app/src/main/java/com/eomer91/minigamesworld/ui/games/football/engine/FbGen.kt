@@ -87,6 +87,7 @@ object FbEconomy {
  * Ayni tohum ayni dunyayi uretir.
  */
 class FbGen(private val seed: Long, existing: FbWorld? = null) {
+
     private val rnd = FbRandom(seed)
     private val countries = FbCountries.all
     /** Var olan dunyaya (oyun icinde) yeni oyuncu/personel eklemek icin [existing] verilir. */
@@ -257,7 +258,7 @@ class FbGen(private val seed: Long, existing: FbWorld? = null) {
             age <= 32 -> -3f
             else -> -9f
         }
-        val ca = fixedCa ?: (quality + ageAdj).roundToInt().coerceIn(25, 195)
+        val ca = fixedCa ?: starCap(quality + ageAdj).roundToInt().coerceIn(25, 195)
         val growth = when {
             age <= 18 -> 30f + rnd.gauss() * 18f
             age <= 20 -> 20f + rnd.gauss() * 14f
@@ -265,7 +266,7 @@ class FbGen(private val seed: Long, existing: FbWorld? = null) {
             age <= 26 -> 3f + abs(rnd.gauss()) * 4f
             else -> abs(rnd.gauss()) * 2f
         }
-        val potential = fixedPotential?.coerceIn(ca, 200) ?: (ca + max(0f, growth)).roundToInt().coerceIn(ca, 200)
+        val potential = fixedPotential?.coerceIn(ca, 200) ?: max(ca.toFloat(), starCap(ca + max(0f, growth))).roundToInt().coerceIn(ca, 200)
 
         val culture = rnd.weighted(c.cultures.map { it.first to it.second })
         var first: String; var last: String; var tries = 0
@@ -390,6 +391,13 @@ class FbGen(private val seed: Long, existing: FbWorld? = null) {
     }
 
     companion object {
+        /** Yildiz oyuncu esigi: bunun ustundeki yetenek/potansiyel sikistirilir. */
+        const val STAR_KNEE = 140f
+        const val STAR_SLOPE = 0.75f
+
+        /** Yuksek degerleri yumusakca sikistirir: dunyada cok az yildiz oyuncu olsun. */
+        fun starCap(v: Float): Float = if (v <= STAR_KNEE) v else STAR_KNEE + (v - STAR_KNEE) * STAR_SLOPE
+
         /** Kadro sablonu: ilk 11 + yedekler (mevki sirasi) */
         val SQUAD_TEMPLATE = listOf(
             Pos.GK, Pos.DR, Pos.DC, Pos.DC, Pos.DL, Pos.DM, Pos.MC, Pos.MC, Pos.AMR, Pos.AML, Pos.ST,
