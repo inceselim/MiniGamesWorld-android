@@ -133,12 +133,12 @@ fun FbSquad(world: FbWorld, ui: FbUiState, vm: FootballViewModel) {
                         if (p.loanFrom >= 0) Badge("K", FbColors.Purple)
                         if (p.wantsAway) Badge("!", FbColors.Yellow)
                         val growth = p.currentAbility() - p.caStart
-                        if (youthView && growth != 0) Text(" ${if (growth > 0) "+" else ""}$growth", color = if (growth > 0) FbColors.Green else FbColors.Red, fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                        if (growth != 0) Text(" ${if (growth > 0) "+" else ""}$growth", color = if (growth > 0) FbColors.Green else FbColors.Red, fontSize = 11.sp, fontWeight = FontWeight.Bold)
                     }
                     FbCell(stringResource(posShort(p.bestPos())), 46.dp, AppColors.TextMuted, bold = true)
                     FbCell("${world.age(p)}", 36.dp, AppColors.TextMuted)
-                    Box(Modifier.width(78.dp)) { FbStars(FbFormat.stars(eca), 12.dp) }
-                    Box(Modifier.width(78.dp)) { FbStars(FbFormat.stars(epa), 12.dp, if (p.id in world.revealed) FbColors.Green else FbColors.Yellow) }
+                    Box(Modifier.width(78.dp)) { FbRating(eca) }
+                    Box(Modifier.width(78.dp)) { FbRating(epa, color = if (p.id in world.revealed) FbColors.Green else FbColors.Yellow) }
                     Box(Modifier.width(52.dp)) { FbBar(p.condition) }
                     Box(Modifier.width(52.dp)) { FbBar(p.morale) }
                     FbCell("%.1f".format(p.form / 10f), 40.dp, FbColors.pct(p.form + 15))
@@ -186,11 +186,11 @@ fun FbPlayerDialog(world: FbWorld, ui: FbUiState, vm: FootballViewModel, p: FbPl
                 }
                 Column(horizontalAlignment = Alignment.End) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text(stringResource(R.string.fb_col_ability) + " ", color = AppColors.TextSecondary, fontSize = 12.sp); FbStars(FbFormat.stars(eca), 14.dp)
+                        Text(stringResource(R.string.fb_col_ability) + " ", color = AppColors.TextSecondary, fontSize = 12.sp); FbRating(eca, 15.sp, outOf = true)
                     }
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Text(stringResource(R.string.fb_col_potential) + " ", color = AppColors.TextSecondary, fontSize = 12.sp)
-                        FbStars(FbFormat.stars(epa), 14.dp, if (revealed) FbColors.Green else FbColors.Yellow)
+                        FbRating(epa, 15.sp, if (revealed) FbColors.Green else FbColors.Yellow, outOf = true)
                     }
                 }
                 IconButton(onClick = onClose) { Icon(Icons.Rounded.Close, contentDescription = null, tint = AppColors.TextSecondary) }

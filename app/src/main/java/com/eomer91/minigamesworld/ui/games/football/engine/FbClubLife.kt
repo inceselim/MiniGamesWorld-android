@@ -525,7 +525,11 @@ object FbClubLife {
         else FbEconomy.roundValue((400_000.0 * (facilityLevel(c, f) + 1.0).pow(1.7) * cs).roundToLong())
     }
 
-    fun upgradeDays(c: FbClub, f: Facility): Int = if (f == Facility.CAPACITY) 240 else 60 + facilityLevel(c, f) * 12
+    /** DENEME: tum insaatlar 10 gun. Eski deger: kapasite 240, digerleri 60 + seviye*12 gun. */
+    @Suppress("UNUSED_PARAMETER")
+    fun upgradeDays(c: FbClub, f: Facility): Int = TEST_UPGRADE_DAYS
+
+    const val TEST_UPGRADE_DAYS = 10
 
     /** Yatirim baslat. Basarisizsa neden (null = basladi). */
     fun startUpgrade(world: FbWorld, c: FbClub, f: Facility): String? {

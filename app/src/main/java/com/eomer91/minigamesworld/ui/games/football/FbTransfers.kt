@@ -153,8 +153,8 @@ private fun PlayerList(world: FbWorld, list: List<FbPlayer>, onOpen: (Int) -> Un
                         color = AppColors.TextSecondary, fontSize = 11.sp, maxLines = 1)
                 }
                 FbCell("${world.age(p)}", 32.dp, AppColors.TextMuted)
-                Box(Modifier.width(78.dp)) { FbStars(FbFormat.stars(eca), 12.dp) }
-                Box(Modifier.width(78.dp)) { FbStars(FbFormat.stars(epa), 12.dp, if (p.id in world.revealed) FbColors.Green else FbColors.Yellow) }
+                Box(Modifier.width(78.dp)) { FbRating(eca) }
+                Box(Modifier.width(78.dp)) { FbRating(epa, color = if (p.id in world.revealed) FbColors.Green else FbColors.Yellow) }
                 FbCell(FbFormat.money(FbTransfer.value(world, p)), 66.dp, AppColors.TextMuted)
                 FbCell(when { p.askingPrice > 0 -> FbFormat.money(p.askingPrice); p.loanListed -> stringResource(R.string.fb_loan); else -> "" }, 66.dp, FbColors.Blue)
             }

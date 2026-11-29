@@ -253,6 +253,15 @@ fun FbCrest(color1: Int, color2: Int, short: String, size: Dp = 36.dp) {
     }
 }
 
+/** Oyuncu yetenegi 200 uzerinden sayi olarak (yildiz yerine). */
+@Composable
+fun FbRating(value: Int, size: TextUnit = 13.sp, color: Color = FbColors.Yellow, outOf: Boolean = false) {
+    Row(verticalAlignment = Alignment.Bottom) {
+        Text("${value.coerceIn(0, 200)}", color = color, fontSize = size, fontWeight = FontWeight.Black)
+        if (outOf) Text("/200", color = AppColors.TextMuted, fontSize = size * 0.7f)
+    }
+}
+
 @Composable
 fun FbStars(value: Float, size: Dp = 14.dp, color: Color = FbColors.Yellow) {
     Row {
